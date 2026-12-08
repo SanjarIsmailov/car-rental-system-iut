@@ -14,7 +14,7 @@
             "model": "Gentra",
             "year": 2022,
             "daily_price": 400000,
-            "available": true
+            "available": false
         },
         {
             "id": 3,
@@ -38,6 +38,22 @@
             "model": "SU7",
             "year": 2026,
             "daily_price": 900000.0,
+            "available": true
+        },
+        {
+            "id": 6,
+            "brand": "Chevrolet",
+            "model": "Onix",
+            "year": 2026,
+            "daily_price": 500000.0,
+            "available": true
+        },
+        {
+            "id": 7,
+            "brand": "Zeekr",
+            "model": "9x",
+            "year": 2026,
+            "daily_price": 1500000.0,
             "available": true
         }
     ],
@@ -64,6 +80,14 @@
             "days": 2,
             "total_price": 800000,
             "status": "RETURNED"
+        },
+        {
+            "id": 3,
+            "car_id": 2,
+            "customer_id": 1,
+            "days": 1,
+            "total_price": 400000,
+            "status": "ACTIVE"
         }
     ]
 }
