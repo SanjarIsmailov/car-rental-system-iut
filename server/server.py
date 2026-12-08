@@ -7,7 +7,6 @@ class ClientHandler(socketserver.StreamRequestHandler):
     def handle(self):
         print(f"[CONNECTED] {self.client_address}")
         try:
-            # Each line is one complete JSON request.
             for raw_line in self.rfile:
                 try:
                     request = json.loads(raw_line.decode("utf-8"))
@@ -19,7 +18,6 @@ class ClientHandler(socketserver.StreamRequestHandler):
                 except (KeyError, TypeError, ValueError) as exc:
                     response = {"success": False, "error": str(exc)}
                 except Exception:
-                    # Keep an unexpected request error from killing the server.
                     response = {"success": False, "error": "Internal server error"}
 
                 encoded = (json.dumps(response) + "\n").encode("utf-8")
